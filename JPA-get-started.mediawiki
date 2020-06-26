@@ -18,3 +18,4 @@
 
 hibernate.id.new_generator_mappings -> JPA 표준에 맞춘 새로운 키 생성 전략을 사용한다. (추후 자세한 내용 알려준다함)
 
+META-INF/persistence.xml
